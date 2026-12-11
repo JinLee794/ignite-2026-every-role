@@ -31,7 +31,7 @@ Link straight to a role with `?role=<id>`:
 - **Where it connects:** your team's jobs, each answered across all of Ignite, with the team that brings each answer
 - **Missions:** a small first step for each play, success criteria agreed before it starts, and who to bring
 - **Watch list** and **all announcements**, each linked to its Ignite sessions, demos and labs
-- **Present to me:** two AI-generated voices (MAI-Voice) walk through each chapter, opening with a line for your role and talking over the demo clips
+- **Present to me:** two AI-generated voices (MAI-Voice) walk through each chapter, opening with a line for your role and talking over the demo clips, each of which plays through before the next card
 
 Press **L** to change role, **⌘K** or **Ctrl K** to jump anywhere, **R** for sources, **N** for speaker notes and **P** to present.
 
