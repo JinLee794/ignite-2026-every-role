@@ -35,10 +35,10 @@ Link straight to a role with `?role=<id>`:
 
 Press **L** to change role, **⌘K** or **Ctrl K** to jump anywhere, **R** for sources, **N** for speaker notes and **P** to present.
 
-Built from public sources only: the Ignite 2026 Book of News, announcement posts, Microsoft Learn, the keynote transcript and the session catalog, checked on December 8–9, 2026. Preview and Frontier features can change before general availability. Screenshots, diagrams and short silent demo clips come from Microsoft Learn, public Microsoft and GitHub blogs and changelogs, credited and linked on each card.
+Built from public sources only: the Ignite 2026 Book of News, announcement posts, Microsoft Learn, the keynote transcript and the session catalog, checked on December 8–10, 2026. Preview and Frontier features can change before general availability. Screenshots, diagrams and short silent demo clips come from Microsoft Learn, public Microsoft and GitHub blogs and changelogs, credited and linked on each card.
 
 ## Layout
 
-- `index.html`: the built brief (about 45 MB), self-contained and works offline
+- `index.html`: the built brief (about 63 MB), self-contained and works offline
 
 This is a personal project, not an official Microsoft publication.
