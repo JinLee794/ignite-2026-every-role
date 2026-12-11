@@ -31,14 +31,14 @@ Link straight to a role with `?role=<id>`:
 - **Where it connects:** your team's jobs, each answered across all of Ignite, with the team that brings each answer
 - **Missions:** a small first step for each play, success criteria agreed before it starts, and who to bring
 - **Watch list** and **all announcements**, each linked to its Ignite sessions, demos and labs
-- **Present to me:** two AI-generated voices (MAI-Voice) walk through each chapter, opening with a line for your role
+- **Present to me:** two AI-generated voices (MAI-Voice) walk through each chapter, opening with a line for your role and talking over the demo clips
 
 Press **L** to change role, **⌘K** or **Ctrl K** to jump anywhere, **R** for sources, **N** for speaker notes and **P** to present.
 
-Built from public sources only: the Ignite 2026 Book of News, announcement posts, Microsoft Learn, the keynote transcript and the session catalog, checked on December 8–10, 2026. Preview and Frontier features can change before general availability. Screenshots, diagrams and short silent demo clips come from Microsoft Learn, public Microsoft and GitHub blogs and changelogs, credited and linked on each card.
+Built from public sources only: the Ignite 2026 Book of News, announcement posts, Microsoft Learn, the keynote transcript and the session catalog, checked on December 8–11, 2026. Preview and Frontier features can change before general availability. Screenshots, diagrams and short silent demo clips come from Microsoft Learn, public Microsoft and GitHub blogs and changelogs, credited and linked on each card.
 
 ## Layout
 
-- `index.html`: the built brief (about 63 MB), self-contained and works offline
+- `index.html`: the built brief (about 54 MB), self-contained and works offline
 
 This is a personal project, not an official Microsoft publication.
